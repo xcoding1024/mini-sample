@@ -1,9 +1,9 @@
 [submodule "client"]
 	path = client
-	url = git@github.com:zhandouxiaojiji/bamboo-sample.git
+	url = git@github.com:xcoding1024/bamboo-sample.git
 [submodule "server"]
 	path = server
-	url = git@github.com:zhandouxiaojiji/bewater-sample.git
+	url = git@github.com:xcoding1024/bewater-sample.git
 [submodule "tools"]
 	path = tools
-	url = git@github.com:zhandouxiaojiji/bamboo-tools.git
+	url = git@github.com:xcoding1024/bamboo-tools.git
