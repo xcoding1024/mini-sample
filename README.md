@@ -1,5 +1,5 @@
 # 小游戏项目
-本项目主要用于展示服务端框架[bewater](https://github.com/zhandouxiaojiji/bewater)和客户端框架[bamboo](https://github.com/zhandouxiaojiji/bamboo)的使用示例
+本项目主要用于展示服务端框架[bewater](https://github.com/xcoding1024/bewater)和客户端框架[bamboo](https://github.com/xcoding1024/bamboo)的使用示例
 
 # 框架与技术栈
 + 客户端: Cocos Creator, Typescript, Bamboo
@@ -9,8 +9,8 @@
 + 网络通讯: Http, WebSocket
 
 # 目录与submodule
-+ client -> 客户端示例 [bamboo-sample](https://github.com/zhandouxiaojiji/bamboo-sample)
-+ server -> 服务端示例 [bewater-sample](https://github.com/zhandouxiaojiji/bewater-sample)
++ client -> 客户端示例 [bamboo-sample](https://github.com/xcoding1024/bamboo-sample)
++ server -> 服务端示例 [bewater-sample](https://github.com/xcoding1024/bewater-sample)
 + cms -> 后台管理示例 bewater-cms-sample
 + tools -> 导表工具
 + common/excel -> 配置表
